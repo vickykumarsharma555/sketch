@@ -1,0 +1,177 @@
+.home-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #0b1120,
+    #111827,
+    #0f172a
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.home-background-glow {
+  position: absolute;
+
+  width: 600px;
+  height: 600px;
+
+  background: rgba(59, 130, 246, 0.15);
+
+  border-radius: 50%;
+
+  filter: blur(140px);
+
+  top: -150px;
+  right: -150px;
+
+  pointer-events: none;
+}
+
+.home-container {
+  width: 100%;
+  max-width: 1200px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.home-header {
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+.home-title {
+  color: white;
+
+  font-size: 4rem;
+
+  font-weight: 800;
+
+  margin-bottom: 12px;
+
+  letter-spacing: 1px;
+}
+
+.home-subtitle {
+  color: #94a3b8;
+
+  font-size: 1.1rem;
+
+  margin: 0;
+}
+
+.home-content {
+  display: grid;
+
+  grid-template-columns: 1fr auto 1fr;
+
+  gap: 30px;
+
+  align-items: center;
+}
+
+.home-card {
+  background: rgba(17, 24, 39, 0.75);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.4);
+
+  transition: all 0.3s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.card-header {
+  margin-bottom: 25px;
+}
+
+.card-header h2 {
+  color: white;
+
+  margin: 0 0 8px 0;
+
+  font-size: 1.6rem;
+}
+
+.card-header p {
+  color: #94a3b8;
+
+  margin: 0;
+
+  font-size: 0.95rem;
+}
+
+.home-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-divider span {
+  width: 60px;
+  height: 60px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(59, 130, 246, 0.15);
+
+  border: 1px solid rgba(59, 130, 246, 0.35);
+
+  color: white;
+
+  font-weight: 700;
+}
+
+@media (max-width: 992px) {
+  .home-content {
+    grid-template-columns: 1fr;
+  }
+
+  .home-divider {
+    margin: 5px 0;
+  }
+
+  .home-title {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-card {
+    padding: 24px;
+  }
+
+  .home-title {
+    font-size: 2.5rem;
+  }
+
+  .home-subtitle {
+    font-size: 1rem;
+  }
+}

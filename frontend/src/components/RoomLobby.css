@@ -1,0 +1,442 @@
+.lobby-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #0b1120,
+    #111827,
+    #0f172a
+  );
+}
+
+.lobby-card {
+  width: 100%;
+  max-width: 900px;
+
+  padding: 32px;
+
+  border-radius: 24px;
+
+  background: rgba(17, 24, 39, 0.75);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.lobby-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 30px;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+}
+
+.lobby-header h1 {
+  margin: 0;
+
+  color: white;
+
+  font-size: 2rem;
+
+  font-weight: 800;
+}
+
+.room-code-badge {
+  padding: 12px 18px;
+
+  border-radius: 999px;
+
+  color: white;
+
+  font-weight: 700;
+
+  background: rgba(59, 130, 246, 0.15);
+
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.settings-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 16px;
+
+  margin-bottom: 30px;
+}
+
+.setting-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.setting-card span {
+  color: #94a3b8;
+
+  font-size: 14px;
+}
+
+.setting-card strong {
+  color: white;
+
+  font-size: 1.3rem;
+}
+
+.players-card {
+  padding: 24px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  margin-bottom: 24px;
+}
+
+.players-card h3 {
+  margin-top: 0;
+
+  margin-bottom: 18px;
+
+  color: white;
+}
+
+.players-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.player-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.player-name {
+  color: white;
+
+  font-weight: 600;
+}
+
+.host-badge {
+  padding: 5px 10px;
+
+  border-radius: 999px;
+
+  background: rgba(34, 197, 94, 0.15);
+
+  color: #4ade80;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.start-game-btn {
+  width: 100%;
+
+  border: none;
+
+  padding: 16px;
+
+  border-radius: 16px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #3b82f6,
+    #2563eb
+  );
+
+  transition: 0.25s ease;
+}
+
+.start-game-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+/* ========================= */
+/* GAME SCREEN */
+/* ========================= */
+
+.game-page {
+  min-height: 100vh;
+
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #0b1120,
+    #111827,
+    #0f172a
+  );
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.game-header {
+  display: grid;
+
+  grid-template-columns:
+    220px
+    1fr
+    220px;
+
+  gap: 16px;
+}
+
+.game-header-card {
+  padding: 18px;
+
+  border-radius: 18px;
+
+  background: rgba(17, 24, 39, 0.75);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.header-label {
+  color: #94a3b8;
+
+  font-size: 13px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.header-value {
+  color: white;
+
+  font-size: 1.2rem;
+
+  font-weight: 700;
+}
+
+.word-display {
+  letter-spacing: 4px;
+}
+
+.timer-card {
+  text-align: center;
+}
+
+.game-word-card {
+  text-align: center;
+}
+
+.game-layout {
+  flex: 1;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 2fr)
+    minmax(320px, 380px);
+
+  gap: 20px;
+
+  min-height: 0;
+}
+
+.canvas-section {
+  min-width: 0;
+}
+
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+
+  min-height: 0;
+}
+
+.chat-section {
+  height: 500px;
+
+  min-height: 500px;
+
+  max-height: 500px;
+
+  overflow: hidden;
+}
+
+.leaderboard-section {
+  height: 250px;
+
+  min-height: 250px;
+
+  max-height: 250px;
+
+  overflow: hidden;
+}
+
+.leaderboard-card {
+  height: 100%;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: rgba(17, 24, 39, 0.75);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.leaderboard-card h3 {
+  margin-top: 0;
+
+  color: white;
+}
+
+.leaderboard-list {
+  flex: 1;
+
+  min-height: 0;
+
+  overflow-y: auto;
+
+  overflow-x: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.leaderboard-row {
+  display: grid;
+
+  grid-template-columns:
+    50px
+    1fr
+    60px;
+
+  align-items: center;
+
+  padding: 12px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.leaderboard-rank {
+  color: #60a5fa;
+
+  font-weight: 700;
+}
+
+.leaderboard-name {
+  color: white;
+
+  font-weight: 600;
+}
+
+.leaderboard-score {
+  color: #cbd5e1;
+
+  text-align: right;
+
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .game-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-section {
+    min-height: 350px;
+  }
+
+  .leaderboard-section {
+    height: 220px;
+  }
+}
+
+@media (max-width: 900px) {
+  .settings-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .game-header {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .lobby-card {
+    padding: 22px;
+  }
+
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .room-code-badge {
+    width: 100%;
+
+    text-align: center;
+  }
+}
